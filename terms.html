@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — TrackSub</title>
+  <title>Terms of Service — SubEagle</title>
   <style>
     :root {
       --brand:       #5C6BC0;
@@ -16,459 +16,162 @@
       --white:       #FFFFFF;
       --radius:      10px;
     }
-
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-                   "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      font-size: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px;
     }
-
-    header {
-      background: var(--brand);
-      color: var(--white);
-      padding: 48px 24px 40px;
-      text-align: center;
-    }
-
-    header .app-name {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      opacity: 0.85;
-      margin-bottom: 10px;
-    }
-
-    header h1 {
-      font-size: clamp(26px, 5vw, 36px);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    header p {
-      font-size: 15px;
-      opacity: 0.85;
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
-    }
-
-    .meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 24px;
-      align-items: center;
-      background: var(--brand-light);
-      border: 1px solid #C5CAE9;
-      border-radius: var(--radius);
-      padding: 14px 20px;
-      margin-bottom: 40px;
-      font-size: 14px;
-      color: var(--brand-dark);
-    }
-
+    header { background: var(--brand); color: var(--white); padding: 48px 24px 40px; text-align: center; }
+    header .app-name { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; margin-bottom: 10px; }
+    header h1 { font-size: clamp(26px, 5vw, 36px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+    header p { font-size: 15px; opacity: 0.85; max-width: 520px; margin: 0 auto; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; background: var(--brand-light); border: 1px solid #C5CAE9; border-radius: var(--radius); padding: 14px 20px; margin-bottom: 40px; font-size: 14px; color: var(--brand-dark); }
     .meta span { display: flex; align-items: center; gap: 6px; }
     .meta strong { font-weight: 600; }
-
-    section {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 32px 28px;
-      margin-bottom: 24px;
-    }
-
-    section h2 {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--brand-dark);
-      margin-bottom: 16px;
-      padding-bottom: 12px;
-      border-bottom: 2px solid var(--brand-light);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    section h2 .icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: var(--brand-light);
-      font-size: 16px;
-      flex-shrink: 0;
-    }
-
+    section { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 28px; margin-bottom: 24px; }
+    section h2 { font-size: 20px; font-weight: 700; color: var(--brand-dark); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid var(--brand-light); display: flex; align-items: center; gap: 10px; }
+    section h2 .icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; background: var(--brand-light); font-size: 16px; flex-shrink: 0; }
     p { margin-bottom: 14px; }
     p:last-child { margin-bottom: 0; }
-
-    ul, ol {
-      padding-left: 22px;
-      margin-bottom: 14px;
-    }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; }
     ul:last-child, ol:last-child { margin-bottom: 0; }
-
     li { margin-bottom: 8px; }
     li:last-child { margin-bottom: 0; }
-
-    .callout {
-      border-radius: 8px;
-      padding: 14px 18px;
-      margin: 16px 0;
-      font-size: 15px;
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-    }
+    .callout { border-radius: 8px; padding: 14px 18px; margin: 16px 0; font-size: 15px; display: flex; gap: 12px; align-items: flex-start; }
     .callout .callout-icon { flex-shrink: 0; font-size: 18px; line-height: 1.5; }
-
     .callout-green  { background: #E8F5E9; border-left: 4px solid #43A047; color: #1B5E20; }
     .callout-blue   { background: #E3F2FD; border-left: 4px solid #1E88E5; color: #0D47A1; }
     .callout-amber  { background: #FFF8E1; border-left: 4px solid #FFB300; color: #4E342E; }
-
     .table-wrap { overflow-x: auto; margin: 16px 0; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 14px;
-    }
-
-    thead th {
-      background: var(--brand);
-      color: var(--white);
-      text-align: left;
-      padding: 10px 14px;
-      font-weight: 600;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    thead th { background: var(--brand); color: var(--white); text-align: left; padding: 10px 14px; font-weight: 600; }
     thead th:first-child { border-radius: 6px 0 0 0; }
     thead th:last-child  { border-radius: 0 6px 0 0; }
-
     tbody tr:nth-child(even) { background: var(--brand-light); }
     tbody td { padding: 10px 14px; vertical-align: top; border-bottom: 1px solid var(--border); }
-
     a { color: var(--brand); text-decoration: none; }
     a:hover { text-decoration: underline; color: var(--brand-dark); }
-
-    .contact-card {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      background: var(--brand-light);
-      border: 1px solid #C5CAE9;
-      border-radius: 8px;
-      padding: 18px 20px;
-      margin-top: 16px;
-    }
-    .contact-card .contact-icon {
-      font-size: 28px;
-      flex-shrink: 0;
-    }
+    .contact-card { display: flex; align-items: center; gap: 16px; background: var(--brand-light); border: 1px solid #C5CAE9; border-radius: 8px; padding: 18px 20px; margin-top: 16px; }
+    .contact-card .contact-icon { font-size: 28px; flex-shrink: 0; }
     .contact-card p { margin: 0; font-size: 15px; }
     .contact-card strong { display: block; color: var(--brand-dark); margin-bottom: 2px; }
-
-    footer {
-      text-align: center;
-      padding: 32px 24px;
-      font-size: 13px;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
+    footer { text-align: center; padding: 32px 24px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); }
     footer a { color: var(--muted); }
     footer a:hover { color: var(--brand); }
-
-    @media (max-width: 520px) {
-      section { padding: 24px 20px; }
-      header  { padding: 36px 20px 32px; }
-      main    { padding: 32px 16px 64px; }
-    }
+    @media (max-width: 520px) { section { padding: 24px 20px; } header { padding: 36px 20px 32px; } main { padding: 32px 16px 64px; } }
   </style>
 </head>
 <body>
 
 <header>
-  <p class="app-name">NaRiSystems · TrackSub</p>
+  <p class="app-name">NaRiSystems · SubEagle</p>
   <h1>Terms of Service</h1>
-  <p>The plain-language rules for using TrackSub, including how billing, cancellation, and your subscription actually work.</p>
+  <p>The plain-language rules for using SubEagle, including how billing, cancellation, and your subscription actually work.</p>
 </header>
 
 <main>
 
   <div class="meta">
     <span>📅 <strong>Last updated:</strong> July 28, 2026</span>
-    <span>📱 <strong>App:</strong> TrackSub — Bill &amp; Subscription Tracker</span>
+    <span>📱 <strong>App:</strong> SubEagle — Bill &amp; Subscription Tracker</span>
     <span>🏢 <strong>Developer:</strong> NaRiSystems</span>
   </div>
 
   <section id="overview">
     <h2><span class="icon">📄</span> Acceptance of Terms</h2>
-
-    <p>
-      These Terms of Service ("Terms") govern your use of TrackSub ("the App"),
-      provided by NaRiSystems ("we," "us," "our"). By downloading, installing,
-      or using TrackSub, you agree to these Terms. If you do not agree, please
-      do not use the App.
-    </p>
-
-    <p>
-      TrackSub is a bill and subscription tracking app for Android. It helps
-      you track recurring bills and subscriptions, view upcoming due dates and
-      monthly spending, and back up your data via Google Drive. TrackSub is
-      local-first: it does not link to your bank account, and does not access
-      or read your actual financial transactions.
-    </p>
+    <p>These Terms of Service ("Terms") govern your use of SubEagle ("the App"), provided by NaRiSystems ("we," "us," "our"). By downloading, installing, or using SubEagle, you agree to these Terms. If you do not agree, please do not use the App.</p>
+    <p>SubEagle is a bill and subscription tracking app for Android. It helps you track recurring bills and subscriptions, view upcoming due dates and monthly spending, and back up your data via Google Drive. SubEagle is local-first: it does not link to your bank account, and does not access or read your actual financial transactions.</p>
   </section>
 
   <section id="subscription">
     <h2><span class="icon">💳</span> Free Tier &amp; Premium Subscription</h2>
-
-    <p>
-      TrackSub is free to download and use, with core features available at
-      no cost, supported by advertising. An optional Premium subscription is
-      available which removes ads and unlocks additional features (such as
-      Google Drive backup). Premium is offered at:
-    </p>
-
+    <p>SubEagle is free to download and use, with core features available at no cost, supported by advertising. An optional Premium subscription is available which removes ads and unlocks additional features (such as Google Drive backup). Premium is offered at:</p>
     <div class="table-wrap">
       <table>
-        <thead>
-          <tr>
-            <th>Plan</th>
-            <th>Price</th>
-            <th>Billing cycle</th>
-          </tr>
-        </thead>
+        <thead><tr><th>Plan</th><th>Price</th><th>Billing cycle</th></tr></thead>
         <tbody>
-          <tr>
-            <td>Monthly</td>
-            <td>$3.99 USD</td>
-            <td>Every month</td>
-          </tr>
-          <tr>
-            <td>Yearly</td>
-            <td>$39.99 USD</td>
-            <td>Every 12 months</td>
-          </tr>
+          <tr><td>Monthly</td><td>$3.99 USD</td><td>Every month</td></tr>
+          <tr><td>Yearly</td><td>$24.99 USD</td><td>Every 12 months</td></tr>
         </tbody>
       </table>
     </div>
-
-    <p>
-      Prices are shown in your local currency at checkout via Google Play and
-      may vary by region.
-    </p>
+    <p>Prices are shown in your local currency at checkout via Google Play and may vary by region.</p>
   </section>
 
   <section id="billing">
     <h2><span class="icon">🔁</span> Billing, Auto-Renewal &amp; Cancellation</h2>
-
-    <p>
-      All payments are processed entirely through <strong>Google Play Billing</strong>.
-      We do not collect or store your payment card details.
-    </p>
-
-    <div class="callout callout-amber">
-      <span class="callout-icon">⚠️</span>
-      <span>
-        Premium subscriptions <strong>automatically renew</strong> at the end of
-        each billing period (monthly or yearly) unless cancelled at least
-        24 hours before the renewal date.
-      </span>
-    </div>
-
-    <p>
-      You can manage or cancel your subscription at any time through the
-      Google Play Store app, under <strong>Subscriptions</strong>. Cancelling
-      stops future renewals; you retain Premium access until the end of the
-      period you've already paid for.
-    </p>
+    <p>All payments are processed entirely through <strong>Google Play Billing</strong>. We do not collect or store your payment card details.</p>
+    <div class="callout callout-amber"><span class="callout-icon">⚠️</span><span>Premium subscriptions <strong>automatically renew</strong> at the end of each billing period (monthly or yearly) unless cancelled at least 24 hours before the renewal date.</span></div>
+    <p>You can manage or cancel your subscription at any time through the Google Play Store app, under <strong>Subscriptions</strong>. Cancelling stops future renewals; you retain Premium access until the end of the period you've already paid for.</p>
   </section>
 
   <section id="trials">
     <h2><span class="icon">🎁</span> Free Trials</h2>
-
-    <p>
-      If a free trial is offered for Premium, it will be clearly disclosed at
-      the time of purchase, along with its duration and the date your paid
-      subscription will begin if you do not cancel before the trial ends.
-    </p>
+    <p>If a free trial is offered for Premium, it will be clearly disclosed at the time of purchase, along with its duration and the date your paid subscription will begin if you do not cancel before the trial ends.</p>
   </section>
 
   <section id="refunds">
     <h2><span class="icon">↩️</span> Refunds</h2>
-
-    <p>
-      Refund requests are handled according to Google Play's refund policies,
-      since all purchases are processed through Google Play Billing.
-    </p>
-
-    <div class="callout callout-blue">
-      <span class="callout-icon">🔗</span>
-      <span>
-        Please refer to
-        <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">
-          Google Play's Help Center
-        </a>
-        for current refund procedures, or contact us directly at the email
-        below and we'll do our best to assist.
-      </span>
-    </div>
+    <p>Refund requests are handled according to Google Play's refund policies, since all purchases are processed through Google Play Billing.</p>
+    <div class="callout callout-blue"><span class="callout-icon">🔗</span><span>Please refer to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play's Help Center</a> for current refund procedures, or contact us directly at the email below and we'll do our best to assist.</span></div>
   </section>
 
   <section id="data">
     <h2><span class="icon">🔒</span> Your Data</h2>
-
-    <p>
-      TrackSub stores your bill and subscription data locally on your device
-      by default. If you enable Google Drive backup, your data is stored in
-      your own personal Google Drive account, accessible only to you. We do
-      not sell your personal data.
-    </p>
-
-    <p>
-      For full details, see our
-      <a href="https://narisystems.github.io/tracksub/privacy_policy.html">Privacy Policy</a>.
-    </p>
+    <p>SubEagle stores your bill and subscription data locally on your device by default. If you enable Google Drive backup, your data is stored in your own personal Google Drive account, accessible only to you. We do not sell your personal data.</p>
+    <p>For full details, see our <a href="https://narisystems.github.io/tracksub/privacy_policy.html">Privacy Policy</a>.</p>
   </section>
 
   <section id="acceptable-use">
     <h2><span class="icon">✅</span> Acceptable Use</h2>
-
-    <p>
-      You agree to use TrackSub only for its intended purpose — tracking your
-      own bills and subscriptions — and not to misuse the App, attempt to
-      reverse-engineer it, or use it in any way that violates applicable law.
-    </p>
+    <p>You agree to use SubEagle only for its intended purpose — tracking your own bills and subscriptions — and not to misuse the App, attempt to reverse-engineer it, or use it in any way that violates applicable law.</p>
   </section>
 
   <section id="ip">
     <h2><span class="icon">™️</span> Intellectual Property</h2>
-
-    <p>
-      TrackSub, including its design, branding, and underlying code, is the
-      property of NaRiSystems. You're granted a personal, non-exclusive,
-      non-transferable license to use the App for your own personal use.
-    </p>
+    <p>SubEagle, including its design, branding, and underlying code, is the property of NaRiSystems. You're granted a personal, non-exclusive, non-transferable license to use the App for your own personal use.</p>
   </section>
 
   <section id="disclaimer">
     <h2><span class="icon">🛡️</span> Disclaimer of Warranties</h2>
-
-    <p>
-      TrackSub is provided "as is." While we work to keep the App accurate
-      and reliable, we do not guarantee it will be error-free or uninterrupted.
-    </p>
-
-    <div class="callout callout-amber">
-      <span class="callout-icon">⚠️</span>
-      <span>
-        TrackSub is a tracking and reminder tool, not a financial or payment
-        platform — we are not responsible for missed payments, bank fees, or
-        financial consequences resulting from reliance on the App's reminders
-        or data.
-      </span>
-    </div>
+    <p>SubEagle is provided "as is." While we work to keep the App accurate and reliable, we do not guarantee it will be error-free or uninterrupted.</p>
+    <div class="callout callout-amber"><span class="callout-icon">⚠️</span><span>SubEagle is a tracking and reminder tool, not a financial or payment platform — we are not responsible for missed payments, bank fees, or financial consequences resulting from reliance on the App's reminders or data.</span></div>
   </section>
 
   <section id="liability">
     <h2><span class="icon">⚖️</span> Limitation of Liability</h2>
-
-    <p>
-      To the fullest extent permitted by law, NaRiSystems shall not be liable
-      for any indirect, incidental, or consequential damages arising from your
-      use of the App.
-    </p>
+    <p>To the fullest extent permitted by law, NaRiSystems shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
   </section>
 
   <section id="changes">
     <h2><span class="icon">🔄</span> Changes to These Terms</h2>
-
-    <p>
-      We may update these Terms from time to time. Material changes will be
-      reflected by updating the "Last updated" date above. Continued use of
-      the App after changes take effect constitutes acceptance of the revised
-      Terms.
-    </p>
-
-    <p>
-      The current version of these Terms is always available at<br />
-      <a href="https://narisystems.github.io/tracksub/terms.html">
-        https://narisystems.github.io/tracksub/terms.html
-      </a>
-    </p>
+    <p>We may update these Terms from time to time. Material changes will be reflected by updating the "Last updated" date above. Continued use of the App after changes take effect constitutes acceptance of the revised Terms.</p>
+    <p>The current version of these Terms is always available at<br /><a href="https://narisystems.github.io/tracksub/terms.html">https://narisystems.github.io/tracksub/terms.html</a></p>
   </section>
 
   <section id="termination">
     <h2><span class="icon">🚪</span> Termination</h2>
-
-    <p>
-      You may stop using TrackSub at any time by uninstalling the App and
-      cancelling any active subscription via Google Play. We reserve the right
-      to suspend access for users who violate these Terms.
-    </p>
+    <p>You may stop using SubEagle at any time by uninstalling the App and cancelling any active subscription via Google Play. We reserve the right to suspend access for users who violate these Terms.</p>
   </section>
 
   <section id="governing-law">
     <h2><span class="icon">🏛️</span> Governing Law</h2>
-
-    <p>
-      These Terms are governed by the laws of India, without regard to
-      conflict of law principles.
-    </p>
+    <p>These Terms are governed by the laws of India, without regard to conflict of law principles.</p>
   </section>
 
   <section id="contact">
     <h2><span class="icon">✉️</span> Contact Us</h2>
-
     <p>Questions about these Terms? We'd love to hear from you.</p>
-
-    <div class="contact-card">
-      <span class="contact-icon">📬</span>
-      <p>
-        <strong>NaRiSystems — Terms Enquiries</strong>
-        <a href="mailto:narisystems@gmail.com">narisystems@gmail.com</a>
-      </p>
-    </div>
-
-    <p style="margin-top:16px;">
-      You can also learn more about the app at
-      <a href="https://narisystems.github.io/tracksub" target="_blank" rel="noopener">
-        narisystems.github.io/tracksub
-      </a>
-      or view the app on the
-      <a href="https://play.google.com/store/apps/details?id=com.tracksub.app.free"
-         target="_blank" rel="noopener">
-        Google Play Store
-      </a>.
-    </p>
+    <div class="contact-card"><span class="contact-icon">📬</span><p><strong>NaRiSystems — Terms Enquiries</strong><a href="mailto:narisystems@gmail.com">narisystems@gmail.com</a></p></div>
+    <p style="margin-top:16px;">You can also learn more about the app at <a href="https://narisystems.github.io/tracksub" target="_blank" rel="noopener">narisystems.github.io/tracksub</a> or view the app on the <a href="https://play.google.com/store/apps/details?id=com.tracksub.app.free" target="_blank" rel="noopener">Google Play Store</a>.</p>
   </section>
 
 </main>
 
 <footer>
-  <p>
-    © 2026 NaRiSystems. All rights reserved. &nbsp;·&nbsp;
-    <a href="https://narisystems.github.io/tracksub/privacy_policy.html">Privacy Policy</a> &nbsp;·&nbsp;
-    <a href="https://play.google.com/store/apps/details?id=com.tracksub.app.free">Google Play</a>
-  </p>
-  <p style="margin-top:6px;">
-    TrackSub v1.0.0 &nbsp;·&nbsp; Terms of Service last updated July 28, 2026
-  </p>
+  <p>© 2026 NaRiSystems. All rights reserved. &nbsp;·&nbsp; <a href="https://narisystems.github.io/tracksub/privacy_policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.tracksub.app.free">Google Play</a></p>
+  <p style="margin-top:6px;">SubEagle v1.0.0 &nbsp;·&nbsp; Terms of Service last updated July 28, 2026</p>
 </footer>
 
 </body>
